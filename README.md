@@ -173,7 +173,7 @@ Now it is your turn.
 You are given a fraction class that uses many special methods of Python to overload the basic maths operations on fractions. Some of the methods have been completed for you. Go through the methods which have been completed and understand them.
 Some of the methods have been left for you to complete.
 
-### la9c - Complete the methods in fraction class
+### lab9c - Complete the methods in fraction class
 **Objective:** Strengthen your understanding of operator overloading by completing missing special methods in a Fraction class that supports arithmetic and comparison operations.
 
 **Instructions:**
