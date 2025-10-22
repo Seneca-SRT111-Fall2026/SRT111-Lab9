@@ -1,4 +1,4 @@
-# PRG101-Lab8
+# PRG101-Lab 9
 ### Submission Details
 In this lab, you will work on two examples to overload math operators and use "Python’s special functions". All scripts must be written in GitHub Codespaces. 
 For some of the tasks, you will need to capture more than one screenshots to show all the code.
