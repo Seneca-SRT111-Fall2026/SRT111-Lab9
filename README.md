@@ -128,7 +128,7 @@ Now it is your turn.
 **Instructions:**
 - Create a new Python file called `complexnumber.py`.
 - Copy the code from above class `ComplexNumber` in the file.
-- Create a new method called `__sub__()` inside the class. This method should:
+- Create a new method called `__sub__(self, other)` inside the class. This method should:
   - take two objects of the class and subtract them.
   - return a new ComplexNumber object whose real and imaginary parts are the difference of the two operands.
   - this is the same as the implementation of `__add__()`. Just subtract instead of addition.
