@@ -139,9 +139,9 @@ Now it is your turn.
   - Displays the result using your class’s __str__() method.
 - Run the script from command line using the command: Python `./complexnumbers_tester.py`.
 - Take a clear screenshot showing:
-  - the `__sub__`() method.
-  - code from `main()` to test the subtraction.
-  - the terminal output.
+   - The __sub__() method in `complexnumber.py`.
+  - The new equality test code in `main()`.
+  - The terminal output.
   
 ### lab9b - Overload the Equality Operator (__eq__)
 **Objective:** Learn how to overload the equality operator `(==)` in Python to compare two objects based on their attribute values..
@@ -165,9 +165,9 @@ Now it is your turn.
   ```
 - Run your script from the command line:
 - Take a screenshot showing:
-  - The __eq__() method in complexnumber.py
-  - The new equality test code in main()
-  - The terminal output
+  - The __eq__() method in `complexnumber.py`.
+  - The new equality test code in `main()`.
+  - The terminal output.
 
 ## INVESTIGATION 2: UNDERSTANDING AND USING THE GIVEN FRACTION CLASS.
 You are given a fraction class that uses many special methods of Python to overload the basic maths operations on fractions. Some of the methods have been completed for you. Go through the methods which have been completed and understand them.
