@@ -140,8 +140,8 @@ Now it is your turn.
 - Run the script from command line using the command: Python `./complexnumbers_tester.py`.
 - Take a clear screenshot showing:
   - the `__sub__`() method.
-  - test subtraction test in main.
-  - the output.
+  - code from `main()` to test the subtraction.
+  - the terminal output.
   
 ### lab9b - Overload the Equality Operator (__eq__)
 **Objective:** Learn how to overload the equality operator `(==)` in Python to compare two objects based on their attribute values..
