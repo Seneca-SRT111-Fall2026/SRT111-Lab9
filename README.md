@@ -124,8 +124,8 @@ Now it is your turn.
 
 ### lab9a - Overload the subtraction operator
 **Objective:** Learn how to overload the subtraction operator in Python by implementing the __sub__() special method in a custom class.
-**Instructions:**
 
+**Instructions:**
 - Create a new Python file called `complexnumber.py`.
 - Copy the above class `ComplexNumber` in the file.
 - Create a new method called `__sub__()` inside the class. This method should:
@@ -145,6 +145,7 @@ Now it is your turn.
   
 ### lab9b - Overload the Equality Operator (__eq__)
 **Objective:** Learn how to overload the equality operator `(==)` in Python to compare two objects based on their attribute values..
+
 **Instructions:**
 - Open your existing complexnumber.py file.
 - Add a new method called `__eq__(self, other)` inside the `ComplexNumber` class.
