@@ -173,16 +173,26 @@ Now it is your turn.
 You are given a fraction class that uses many special methods of Python to overload the basic maths operations on fractions. Some of the methods have been completed for you. Go through the methods which have been completed and understand them.
 Some of the methods have been left for you to complete.
 
-### lab8b - Complete the methods in fraction class [3.0 points]
-- Complete the rest of the methods by following the comments in the given fraction class.
-- Create a new file called fraction_tester.py.
-- Import fraction class in the fraction_tester.py.
-- Create main() in fraction_tester.py.
-- Create two objects of `Fraction` class.
-- Demonstrate the use of all methods from Fraction class for the two Fraction objects/
-- Take clear screenshots of the methods that you have been assigned to complete and the test code and the output.
-- Make sure to organise and name the screenshots correctly.
-- Add the screenshots in the pdf.
+### la9c - Complete the methods in fraction class
+**Objective:** Strengthen your understanding of operator overloading by completing missing special methods in a Fraction class that supports arithmetic and comparison operations.
+
+**Instructions:**
+- Open the provided file `fraction.py.`
+- This file contains a partially completed `Fraction` class that uses Python’s special methods to overload basic math and comparison operations (such as addition, subtraction, multiplication, etc.).
+- Carefully read the methods that are already implemented. Understand how they work before modifying or adding new ones.
+- Complete the remaining methods as directed by the comments in the `fraction.py` file.
+   - (Each incomplete method will have a comment explaining what needs to be done.)
+- Create a new file called `fraction_tester.py`.
+- Import `fraction` class in your tester file.
+- Write a  `main()` that:
+   - Creates two Fraction objects (e.g., f1 = Fraction(1, 2) and f2 = Fraction(3, 4))
+   - Demonstrates the use of all methods from the Fraction class, including those you completed.
+- Take clear screenshots showing:
+   - The methods you completed in fraction.py
+   - The test code in fraction_tester.py
+   - The output in the terminal
+   - Label and organize your screenshots properly.
+
 
 ## INVESTIGATION 3: REFLECTION
 Over the past three weeks, we have covered several key concepts in Python, including classes, objects, encapsulation, instance variables, calling methods, and operator overloading. Reflect on what you have learned so far and explain your understanding of each of these concepts. Additionally, share your thoughts on how you feel about these topics and how they have impacted your interest in Python programming. This part need not to be submitted but I strongly recommend that you write your understanding of these concepts.
