@@ -1,8 +1,9 @@
 ## Lab 9
 ### Submission Details
-In this lab, you will work on two examples to overload math operators and use "Python’s special functions". All scripts must be written in GitHub Codespaces. 
-For some of the tasks, you will need to capture more than one screenshots to show all the code.
+In this lab, you are provided with a Fraction class that demonstrates how Python’s special methods can be used to overload basic mathematical operators.
+The purpose of this class is to represent and manipulate fractions as exact rational numbers, rather than converting them to decimal values that can lose precision.
 
+Some of the special methods in the Fraction class have already been implemented for you. Your task is to carefully study the completed methods to understand how operator overloading works and then complete the remaining methods according to the given comments.
 ### Lab Objectives
 
 - To be able to implement operator overloading in python.
