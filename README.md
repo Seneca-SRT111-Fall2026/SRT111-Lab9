@@ -1,9 +1,7 @@
 ## Lab 9
-### Submission Details
-In this lab, you are provided with a Fraction class that demonstrates how Python’s special methods can be used to overload basic mathematical operators.
-The purpose of this class is to represent and manipulate fractions as exact rational numbers, rather than converting them to decimal values that can lose precision.
+In this lab, you will work on two examples to overload math operators and use "Python’s special functions". Write the scripts in "GitHub Codespaces". For some of the tasks, you will need to capture more than one screenshots to show all the code.
 
-Some of the special methods in the Fraction class have already been implemented for you. Your task is to carefully study the completed methods to understand how operator overloading works and then complete the remaining methods according to the given comments.
+
 ### Lab Objectives
 
 - To be able to implement operator overloading in python.
@@ -171,8 +169,10 @@ Now it is your turn.
   - The terminal output.
 
 ## INVESTIGATION 2: UNDERSTANDING AND USING THE GIVEN FRACTION CLASS.
-You are given a fraction class that uses many special methods of Python to overload the basic maths operations on fractions. Some of the methods have been completed for you. Go through the methods which have been completed and understand them.
-Some of the methods have been left for you to complete.
+In this lab, you are provided with a Fraction class that demonstrates how Python’s special methods can be used to overload basic mathematical operators.
+The purpose of this class is to represent and manipulate fractions as exact rational numbers, rather than converting them to decimal values that can lose precision.
+
+Some of the special methods in the Fraction class have already been implemented for you. Your task is to carefully study the completed methods to understand how operator overloading works and then complete the remaining methods according to the given comments.
 
 ### lab9c - Complete the methods in fraction class
 **Objective:** Strengthen your understanding of operator overloading by completing missing special methods in a Fraction class that supports arithmetic and comparison operations.
