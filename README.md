@@ -196,14 +196,26 @@ Some of the special methods in the Fraction class have already been implemented 
 
 
 ## INVESTIGATION 3: REFLECTION
-Over the past three weeks, we have covered several key concepts in Python, including classes, objects, encapsulation, instance variables, calling methods, and operator overloading. Reflect on what you have learned so far and explain your understanding of each of these concepts. Additionally, share your thoughts on how you feel about these topics and how they have impacted your interest in Python programming. This part need not to be submitted but I strongly recommend that you write your understanding of these concepts.
-  
+Over the past three weeks, we have covered several key concepts in Python, including classes, objects, encapsulation, instance variables, calling methods, and operator overloading. Reflect on what you have learned so far and explain your understanding of each of these concepts. Additionally, share your thoughts on how you feel about these topics and how they have impacted your interest in Python programming.
+
+### lab9d - Reflection and Summary
+**Objective:** Reflect on the key Python concepts you have learned over the past three weeks and explain how they have contributed to your understanding of object-oriented programming.
+
+**Instructions:**
+- Write a short reflection (about 150–250 words) in which you:
+   - Explain your understanding of each of these concepts in your own words.
+   - Describe how they connect to one another (for example, how objects use instance variables or how operator overloading fits into classes).
+   - Share your personal thoughts on learning these topics — for instance, which concepts you found most interesting or challenging, and how they have influenced your view of Python programming.
+- This reflection must be submitted as part of your Lab 9 work.
+- You may write it directly in a text or Word document and include it in your lab report PDF. This should be your own reflection, AI generated responses will be graded as zero.
+- 
 ## Lab 9 Sign-Off
 - Submit a PDF on Blackboard, named using your Seneca username (e.g., **yoursenecausername.pdf**).
 - The PDF must include screenshots of the following scripts and their terminal output, clearly showing your GitHub username.
     - lab9a.py
     - lab9b.py
-    - Reflection
+    - lab9c.py
+    - lab9d.py
      
 - Ensure the code and output are clearly readable. Screenshots should be high-resolution (minimum 800x600) and not blurry.
 - Blurry or unreadable submissions will be returned for redo. Resubmissions will only be graded as **Satisfactory** with a grade of 0, provided the work is satisfactory.
