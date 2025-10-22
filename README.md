@@ -1,5 +1,7 @@
 ## Lab 9
-In this lab, you will work on two examples to overload math operators and use "Python’s special functions". Write the scripts in "GitHub Codespaces". For some of the tasks, you will need to capture more than one screenshots to show all the code.
+In this lab, you will work on two examples to overload math operators and use "Python’s special functions". You will explore the concept of operator overloading in Python through a series of hands-on activities that build on each other. Starting with a simple ComplexNumber class, you will learn how Python’s special methods (such as __add__, __sub__, and __eq__) allow objects to interact using familiar operators like +, -, and ==. You will then extend these ideas in a Fraction class to perform precise arithmetic with fractions instead of decimals, gaining deeper insight into how custom classes can behave like built-in types. Finally, you will conclude the workshop with a short reflection to summarize your understanding of classes, objects, encapsulation, instance variables, methods, and operator overloading, and how these concepts connect within Python’s object-oriented programming model.
+
+Write the scripts in "GitHub Codespaces". For some of the tasks, you will need to capture more than one screenshots to show all the code.
 
 
 ### Lab Objectives
@@ -7,7 +9,7 @@ In this lab, you will work on two examples to overload math operators and use "P
 - To be able to implement operator overloading in python.
 - To be able to use special methods in python.
 - Reflect on your learning of object oriented programming
-- 
+  
 # Submission Instructions
 For each task:
 1. **Write the script** in Codespaces.  
