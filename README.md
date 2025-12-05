@@ -138,7 +138,7 @@ Now it is your turn.
 - Run the script from command line using the command: Python `./complexnumbers_tester.py`.
 - Take a clear screenshot showing:
    - The __sub__() method in `complexnumber.py`.
-  - The new equality test code in `main()`.
+  - The new __sub__() test code in `main()`.
   - The terminal output.
   
 ### lab9b - Overload the Equality Operator (__eq__)
