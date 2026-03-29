@@ -186,6 +186,7 @@ print(c3) #4 + 6i
 
 ```
 **What Happens Behind the Scenes?**
+
 When you write:
 ```python
 print(c1)
