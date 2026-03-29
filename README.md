@@ -7,105 +7,158 @@ Environment: GitHub Codespaces<br>
 ----
 
 ## Introduction
-In this lab, you will work on two examples to overload math operators and use "Python’s special functions". You will explore the concept of operator overloading in Python through a series of hands-on activities that build on each other. Starting with a simple ComplexNumber class, you will learn how Python’s special methods (such as __add__, __sub__, and __eq__) allow objects to interact using familiar operators like +, -, and ==. You will then extend these ideas in a Fraction class to perform precise arithmetic with fractions instead of decimals. Finally, you will conclude the workshop with a short reflection to summarize your understanding of object oriented programming.
+Imagine being able to add two objects using `+` just like numbers — this is what operator overloading allows you to do. In this lab, you will explore operator overloading in Python using special (dunder) methods. These methods allow objects of your custom classes to behave like built-in data types when using operators such as `+`, `-`, and `==`.
+
+You will begin by implementing a ComplexNumber class and gradually enhance it by overloading operators like addition, subtraction, and equality. This will help you understand how Python internally maps operators to special methods such as `__add__()`, `__sub__()`, and `__eq__()`.
+
+Next, you will apply these concepts to a Fraction class to perform precise arithmetic operations without relying on floating-point numbers.
+
+By the end of this lab, you will have a stronger understanding of:
+
+- How operator overloading works in Python
+- How special methods enable intuitive object behavior
+- How object-oriented programming improves code readability and usability
+
+You will also complete a short reflection to consolidate your understanding of these concepts.
 
 ----
 
 ### Lab Objectives
+By the end of this lab, you will be able to:
+- Implement operator overloading in Python using special methods such as `__add__()`, `__sub__()`, and `__eq__()`
+- Apply special methods to enable custom objects to work with built-in operators like `+`, `-`, and `==`
+- Design and test Python classes that model real-world concepts (e.g., complex numbers and fractions)
+- Analyze how operator overloading improves code readability and usability
+- Design and test Python classes using multiple operator overloads and validate their behavior through program output
+- Reflect on how object-oriented programming principles were applied in this lab
 
-- To be able to implement operator overloading in python.
-- To be able to use special methods in python.
-- Reflect on your learning of object oriented programming
-  
+---
+
 # Submission Instructions
-For each task:
+For each task, complete the following steps:
 1. Write the script in Codespaces.  
 2. Run the script from the **terminal**.  
 3. Take a screenshot that clearly shows:  
    - Your **code** in the editor.  
-   - The **terminal output**, including your **username** visible in the terminal.  
-4. Insert the screenshot into a Word document under the heading that matches the task name:  
+   - The **terminal output**
+   - Your **username** visible in the terminal
+4. Insert each screenshot into a Word document under the appropriate heading:
    - Example: **Task 1**, **Task 2**, **Task 3**, etc.
-   - You may need to capture multiple screenshots for each question, please ensure that you put them in the right order under the headings.
-5. After completing all tasks, convert the Word document to PDF.  Name the PDF file using your `yoursenecausername.pdf`
-6. Submit the PDF file as your final lab submission on Blackbaord.
+   - If a task requires multiple screenshots, ensure they are placed in the correct order
+   - Upto 30% marks will eb deducted if the screenshots are not correctly organized under appropiate headings
+6. After completing all tasks, convert the Word document to PDF.  Name the PDF file using your `yoursenecausername.pdf`
+7. Submit the PDF file as your final lab submission on Blackbaord.
 
 ----
 
-## INVESTIGATION 1: PYTHON OPERATOR OVERLOADING
-Operator overloading allows you to define how operators behave with objects of your custom classes. This is done by defining special methods in your class. Let’s explore some of these methods in detail.
-Let's create a class that represents ComplexNumbers in maths, we will overload the +, -, __str__, and __repr__ methods.
+## INVESTIGATION 1: CREATING A COMPLEX NUMBERS CLASS AND OVERLOADING OPERATORS 
+In this investigation, you will learn how to represent complex numbers in Python and how to use operator overloading to work with them. We are using the example of complex numbers becasue the operator overloading makes so much sense for complex numbers.
 
-Complex numbers are numbers that have both a real part and an imaginary part. They are usually written in the form ( a + bi ), where ( a ) is the real part and ( b ) is the imaginary part, and ( i ) is the imaginary unit with the property that ( i^2 = -1 ).
+A **complex number** consists of two parts:
+- A **real part**
+- An **imaginary part**
 
-**Example of a Complex Number**
-
-Let’s take the complex number ( 3 + 4i ):
-
-    The real part is ( 3 ).
-    The imaginary part is ( 4i ).
-
-**Addition of Complex Numbers**
-
-To add two complex numbers, you add their real parts and their imaginary parts separately.
-
-Example: 
+It is typically written in the form:
 ```code
-(3 + 4i) + (1 + 2i) = (3 + 1) + (4i + 2i) = 4 + 6i
+a + bi
 ```
-Let's see how can we implement this functionality in Python. We will use the special method `__add__()` which is called when the + operation is performed on two class objects.
-```Python
+Where:
+- `a` is the real part  
+- `b` is the imaginary part  
+- `i` is the imaginary unit, where i² = -1  
+For exmaple:
+```code
+3 + 4i
+```
+This means:
+
+- Real part = 3
+- Imaginary part = 4
+
+### Why Use a Class?
+Instead of storing the real and imaginary parts in separate variables, we can create a class to represent a complex number as a single object.
+This allows us to:
+- Group related data (real and imaginary parts)
+- Add functionality (such as addition and subtraction)
+- Make our code cleaner and easier to use
+  
+```python
 class ComplexNumber:
     def __init__(self, real, imag):
         self._real = real
         self._imag = imag
-
-    def __add__(self, other):
-        new_real = self._real + other._real
-        new_imag = self._imag + other._imag
-        return ComplexNumber(new_real, new_imag)
-
-# Example usage
-c1 = ComplexNumber(1, 2)
-c2 = ComplexNumber(3, 4)
-c3 = c1 + c2 # __add__() method is called when this statement executes. c1 is passed to `self` reference and c2 is passed to `other` reference
-```
-
-**Printing our class objects**
-
-Let's add a new method to print the objects, so that we can print the complex number objects  in the correct format. Python allows us to use a special `__str__()` Method.
-The` __str__()` method defines the behavior of the str() function and the print statement for class objects. But first lets add a simple method called `display()` to print our objects.
-
-
-```Python
-class ComplexNumber:
-    def __init__(self, real, imag):
-        self._real = real
-        self._imag = imag
-
-    def __add__(self, other):
-        new_real = self._real + other._real
-        new_imag = self._imag + other._imag
-        return ComplexNumber(new_real, new_imag)
 
     def display(self):
         print(f"{self._real} + {self._imag}i")
 
 
 # Example usage
-c1 = ComplexNumber(1, 2)
-c1.display() # output: 1 + 2i
-  
-c2 = ComplexNumber(3, 4)
-c2.display() # output: 3 + 4i
+c1 = ComplexNumber(18, 2)
+c1.display()  # Output: 18 + 2i
 
-c3 = c1 + c2
-c3.display() #4 + 6i
-
+c2 = ComplexNumber(3, 7)
+c2.display()  # Output: 3 + 7i
 ```
-Wouldn't it be interesting if we could simply pass our object to print() function and expect the same output as above? We can do this by using the special method `__str__()`.
-Lets replace our display method with `__str__()` and then use it.
+### Adding two Complext Number by Overloading + Operator
 
+To add two complex numbers, we add their **real parts** and **imaginary parts** separately.
+
+Example: 
+```code
+(3 + 4i) + (1 + 2i) = (3 + 1) + (4i + 2i) = 4 + 6i
+```
+In Python, we can overload the `+ `operator by implementing a special method called:
+```python
+__add__(self, other)
+```
+- self → the object on the left side of +
+- other → the object on the right side of +
+
+```Python
+class ComplexNumber:
+    def __init__(self, real, imag):
+        self._real = real
+        self._imag = imag
+
+    def display(self):
+        print(f"{self._real} + {self._imag}i")
+
+    def __add__(self, other):
+        new_real = self._real + other._real
+        new_imag = self._imag + other._imag
+        return ComplexNumber(new_real, new_imag)
+
+# Example usage
+c1 = ComplexNumber(18, 2)
+c2 = ComplexNumber(3, 7)
+c3 = c1 + c2 # __add__() method is called when this statement executes. c1 is passed to `self` reference and c2 is passed to `other` reference
+c3.display()
+```
+#### What Happens Behind the Scenes?
+
+When you write:
+```python
+c3 = c1 + c2
+```
+Python automatically converts this to:
+```python
+c3 = c1.__add__(c2)
+```
+This is what allows custom objects to work with operators like +.
+
+### Overloading `__Str__` to Print the Class Objects
+
+So far, we have been using a custom `display()` method to print our complex numbers.
+Wouldn't it be more convenient if we could simply use the built-in `print()` function?
+Python allows us to do this by implementing a special method called:
+```python
+__str__(self)
+```
+The `__str__()` method defines how an object is converted to a string when:
+
+- `print()` is called
+- `str()` is used
+  
 ```Python
 class ComplexNumber:
     def __init__(self, real, imag):
@@ -132,8 +185,15 @@ c3 = c1 + c2
 print(c3) #4 + 6i
 
 ```
-This is phenomenal. We are no more calling the boring `display` method. We can simply call the `print` function. When Python sees that there is a call to`print` function with an argument as class objects, it checks for the implementation of `__str__` method and will execute the `__str__` method instead. This is cool!.
-
+#### What Happens Behind the Scenes?
+When you write:
+```python
+print(c1)
+```
+Python internally calls:
+```python
+str(c1)   →   c1.__str__()
+```
 We have used two special methods so far: `__add__()` and  `__str__()`.
 Now it is your turn.
 
