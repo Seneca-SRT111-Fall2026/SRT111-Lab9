@@ -1,7 +1,7 @@
 # Lab 9: Operator Overloading
 **Weight:** 2% <br>
 **Work Type:** Individual <br>
-Environment: GitHub Codespaces
+Environment: GitHub Codespaces<br>
 **Submission Format:** Screenshots
 
 ----
