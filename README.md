@@ -203,21 +203,26 @@ Now it is your turn.
 
 **Instructions:**
 - Create a new Python file called `complexnumber.py`.
-- Copy the code from above class `ComplexNumber` in the file.
-- Create a new method called `__sub__(self, other)` inside the class. This method should:
-  - take two objects of the class and subtract them.
-  - return a new ComplexNumber object whose real and imaginary parts are the difference of the two operands.
-  - this is the same as the implementation of `__add__()`. Just subtract instead of addition.
-- Create a new file called `complexnumber_tester.py`.
-- Import the `ComplexNumber` class and write a `main()` function that:
-  - Creates two complex number objects.
-  - Subtracts them using the `-` operator.
-  - Displays the result using your class’s __str__() method.
-- Run the script from command line using the command: Python `./complexnumbers_tester.py`.
-- Take a clear screenshot showing:
-   - The __sub__() method in `complexnumber.py`.
-  - The new __sub__() test code in `main()`.
-  - The terminal output.
+- Copy your `ComplexNumber` class into this file.
+- Add a new method:
+```python
+__sub__(self, other)
+```
+- This method should:
+   - Subtract the real parts
+   - Subtract the imaginary parts
+   - Return a new ComplexNumber object with the result. (Hint: is similar to __add__(), but use subtraction instead of addition)
+- Create another file called complexnumber_tester.py.
+- In this file, import the ComplexNumber class
+- Write a main() function that:
+   - Creates two complex number objects
+   - Subtracts them using the - operator
+   - Prints the result using print() (this will call __str__())
+- Run your program from the terminal.
+- Capture a screenshot that clearly shows:
+   - The __sub__() method in complexnumber.py
+   - Your test code in complexnumber_tester.py
+   - The terminal output
   
 ### Task 2 - Overload the Equality Operator (__eq__)
 **Objective:** Learn how to overload the equality operator `(==)` in Python to compare two objects based on their attribute values..
