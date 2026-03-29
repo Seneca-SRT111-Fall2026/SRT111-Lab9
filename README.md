@@ -49,7 +49,10 @@ Let’s take the complex number ( 3 + 4i ):
 
 To add two complex numbers, you add their real parts and their imaginary parts separately.
 
-Example: (3 + 4i) + (1 + 2i) = (3 + 1) + (4i + 2i) = 4 + 6i 
+Example: 
+```code
+(3 + 4i) + (1 + 2i) = (3 + 1) + (4i + 2i) = 4 + 6i
+```
 Let's see how can we implement this functionality in Python. We will use the special method `__add__()` which is called when the + operation is performed on two class objects.
 ```Python
 class ComplexNumber:
