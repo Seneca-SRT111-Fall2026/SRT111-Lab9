@@ -1,5 +1,15 @@
-## Lab 9
+# Lab 9: Operator Overloading
+**Weight:** 2% <br>
+**Work Type:** Individual <br>
+Environment: GitHub Codespaces
+**Submission Format:** Screenshots
+
+----
+
+## Introduction
 In this lab, you will work on two examples to overload math operators and use "Python’s special functions". You will explore the concept of operator overloading in Python through a series of hands-on activities that build on each other. Starting with a simple ComplexNumber class, you will learn how Python’s special methods (such as __add__, __sub__, and __eq__) allow objects to interact using familiar operators like +, -, and ==. You will then extend these ideas in a Fraction class to perform precise arithmetic with fractions instead of decimals. Finally, you will conclude the workshop with a short reflection to summarize your understanding of object oriented programming.
+
+----
 
 ### Lab Objectives
 
@@ -9,15 +19,18 @@ In this lab, you will work on two examples to overload math operators and use "P
   
 # Submission Instructions
 For each task:
-1. **Write the script** in Codespaces. For some of the tasks, you will need to capture more than one screenshots to show all the code.
-2. **Run the script** from the **terminal**.  
-3. **Take a screenshot** that clearly shows:  
+1. Write the script in Codespaces.  
+2. Run the script from the **terminal**.  
+3. Take a screenshot that clearly shows:  
    - Your **code** in the editor.  
    - The **terminal output**, including your **username** visible in the terminal.  
-4. **Insert the screenshot** into a Word document under the heading that matches the task name:  
-   - Example: **Lab9a**, **Lab9b**, etc.  
-5. After completing all tasks, **convert the Word document to PDF**.  Name the PDF file using your **yoursenecausername.pdf**
-6. **Submit the PDF file** as your final lab submission on Blackbaord.
+4. Insert the screenshot into a Word document under the heading that matches the task name:  
+   - Example: **Task 1**, **Task 2**, **Task 3**, etc.
+   - You may need to capture multiple screenshots for each question, please ensure that you put them in the right order under the headings.
+5. After completing all tasks, convert the Word document to PDF.  Name the PDF file using your `yoursenecausername.pdf`
+6. Submit the PDF file as your final lab submission on Blackbaord.
+
+----
 
 ## INVESTIGATION 1: PYTHON OPERATOR OVERLOADING
 Operator overloading allows you to define how operators behave with objects of your custom classes. This is done by defining special methods in your class. Let’s explore some of these methods in detail.
