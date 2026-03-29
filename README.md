@@ -198,6 +198,8 @@ str(c1)   →   c1.__str__()
 We have used two special methods so far: `__add__()` and  `__str__()`.
 Now it is your turn.
 
+----
+
 ### Task 1 - Overload the subtraction operator
 **Objective:** Learn how to overload the subtraction operator in Python by implementing the __sub__() special method in a custom class.
 
@@ -223,7 +225,9 @@ __sub__(self, other)
    - The __sub__() method in complexnumber.py
    - Your test code in complexnumber_tester.py
    - The terminal output
-  
+
+----
+
 ### Task 2 - Overload the Equality Operator (__eq__)
 **Objective:** Learn how to overload the equality operator `(==)` in Python to compare two objects based on their attribute values..
 
