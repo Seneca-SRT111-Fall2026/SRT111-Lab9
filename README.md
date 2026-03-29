@@ -134,7 +134,7 @@ c2 = ComplexNumber(3, 7)
 c3 = c1 + c2 # __add__() method is called when this statement executes. c1 is passed to `self` reference and c2 is passed to `other` reference
 c3.display()
 ```
-#### What Happens Behind the Scenes?
+**What Happens Behind the Scenes?**
 
 When you write:
 ```python
@@ -185,7 +185,7 @@ c3 = c1 + c2
 print(c3) #4 + 6i
 
 ```
-#### What Happens Behind the Scenes?
+**What Happens Behind the Scenes?**
 When you write:
 ```python
 print(c1)
