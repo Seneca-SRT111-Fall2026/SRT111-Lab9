@@ -218,7 +218,7 @@ __sub__(self, other)
 - In this file, import the `ComplexNumber` class
 - Write a `main()` function that:
    - Creates two complex number objects
-   - Subtracts them using the - operator
+   - Subtracts them using the `-` operator
    - Prints the result using `print()` (this will call `__str__()`)
 - Run your program from the terminal.
 - Capture a screenshot that clearly shows:
@@ -228,8 +228,8 @@ __sub__(self, other)
 
 ----
 
-### Task 2 - Overload the Equality Operator (__eq__)
-**Objective:** Learn how to overload the equality operator `(==)` in Python to compare two objects based on their attribute values..
+### Task 2 - Overload the Equality Operator `(__eq__)`
+**Objective:** Learn how to overload the equality operator (`==`) to compare two objects based on their values.
 
 **Instructions:**
 - Open your existing `complexnumber.py` file.
@@ -253,6 +253,8 @@ __sub__(self, other)
   - The __eq__() method in `complexnumber.py`.
   - The new equality test code in `main()`.
   - The terminal output.
+
+----
 
 ## INVESTIGATION 2: UNDERSTANDING AND USING THE GIVEN FRACTION CLASS.
 In this lab, you are provided with a Fraction class that demonstrates how Python’s special methods can be used to overload basic mathematical operators.
@@ -280,6 +282,7 @@ Some of the special methods in the Fraction class have already been implemented 
    - The output in the terminal
    - Label and organize your screenshots properly.
 
+---
 
 ## INVESTIGATION 4: REFLECTION
 Over the past three weeks, we have covered several key concepts in Python, including classes, objects, encapsulation, instance variables, calling methods, and operator overloading. Reflect on what you have learned so far and explain your understanding of each of these concepts. Additionally, share your thoughts on how you feel about these topics and how they have impacted your interest in Python programming.
