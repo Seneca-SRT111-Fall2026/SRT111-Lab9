@@ -297,7 +297,7 @@ Over the past three weeks, we have covered several key concepts in Python, inclu
    - Share your personal thoughts on learning these topics — for instance, which concepts you found most interesting or challenging, and how they have influenced your view of Python programming.
 - This reflection must be submitted as part of your Lab 9 work.
 - You may write it directly in a text or Word document and include it in your lab report PDF. This should be your own reflection, AI generated responses will be graded as zero.
-- 
+
 ## Lab 9 Sign-Off
 - Submit a PDF on Blackboard, named using your Seneca username (e.g., **yoursenecausername.pdf**).
 - The PDF must include screenshots of the following scripts and their terminal output, clearly showing your GitHub username.
