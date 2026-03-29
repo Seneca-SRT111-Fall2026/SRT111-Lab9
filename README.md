@@ -35,6 +35,7 @@ For each task:
 ## INVESTIGATION 1: PYTHON OPERATOR OVERLOADING
 Operator overloading allows you to define how operators behave with objects of your custom classes. This is done by defining special methods in your class. Let’s explore some of these methods in detail.
 Let's create a class that represents ComplexNumbers in maths, we will overload the +, -, __str__, and __repr__ methods.
+
 Complex numbers are numbers that have both a real part and an imaginary part. They are usually written in the form ( a + bi ), where ( a ) is the real part and ( b ) is the imaginary part, and ( i ) is the imaginary unit with the property that ( i^2 = -1 ).
 
 **Example of a Complex Number**
