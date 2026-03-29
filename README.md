@@ -60,9 +60,6 @@ class ComplexNumber:
         self._real = real
         self._imag = imag
 
-def display(self):
-        print(f"{self._real} + {self._imag}i")
-
     def __add__(self, other):
         new_real = self._real + other._real
         new_imag = self._imag + other._imag
@@ -70,11 +67,8 @@ def display(self):
 
 # Example usage
 c1 = ComplexNumber(1, 2)
-c1.display()
 c2 = ComplexNumber(3, 4)
-c2.display()
 c3 = c1 + c2 # __add__() method is called when this statement executes. c1 is passed to `self` reference and c2 is passed to `other` reference
-c3.display()
 ```
 
 **Printing our class objects**
