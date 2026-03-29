@@ -137,7 +137,7 @@ This is phenomenal. We are no more calling the boring `display` method. We can s
 We have used two special methods so far: `__add__()` and  `__str__()`.
 Now it is your turn.
 
-### lab9a - Overload the subtraction operator
+### Task 1 - Overload the subtraction operator
 **Objective:** Learn how to overload the subtraction operator in Python by implementing the __sub__() special method in a custom class.
 
 **Instructions:**
@@ -158,11 +158,11 @@ Now it is your turn.
   - The new __sub__() test code in `main()`.
   - The terminal output.
   
-### lab9b - Overload the Equality Operator (__eq__)
+### Task 2 - Overload the Equality Operator (__eq__)
 **Objective:** Learn how to overload the equality operator `(==)` in Python to compare two objects based on their attribute values..
 
 **Instructions:**
-- Open your existing complexnumber.py file.
+- Open your existing `complexnumber.py` file.
 - Add a new method called `__eq__(self, other)` inside the `ComplexNumber` class.
 - This method should:
   - Compare the real parts and imaginary parts of both objects
@@ -190,7 +190,7 @@ The purpose of this class is to represent and manipulate fractions as exact rati
 
 Some of the special methods in the Fraction class have already been implemented for you. Your task is to carefully study the completed methods to understand how operator overloading works and then complete the remaining methods according to the given comments.
 
-### lab9c - Complete the methods in fraction class
+### Task 3 - Complete the methods in fraction class
 **Objective:** Strengthen your understanding of operator overloading by completing missing special methods in a Fraction class that supports arithmetic and comparison operations.
 
 **Instructions:**
@@ -211,10 +211,10 @@ Some of the special methods in the Fraction class have already been implemented 
    - Label and organize your screenshots properly.
 
 
-## INVESTIGATION 3: REFLECTION
+## INVESTIGATION 4: REFLECTION
 Over the past three weeks, we have covered several key concepts in Python, including classes, objects, encapsulation, instance variables, calling methods, and operator overloading. Reflect on what you have learned so far and explain your understanding of each of these concepts. Additionally, share your thoughts on how you feel about these topics and how they have impacted your interest in Python programming.
 
-### lab9d - Reflection and Summary
+### Task 4 - Reflection and Summary
 **Objective:** Reflect on the key Python concepts you have learned over the past three weeks and explain how they have contributed to your understanding of object-oriented programming.
 
 **Instructions:**
@@ -228,10 +228,10 @@ Over the past three weeks, we have covered several key concepts in Python, inclu
 ## Lab 9 Sign-Off
 - Submit a PDF on Blackboard, named using your Seneca username (e.g., **yoursenecausername.pdf**).
 - The PDF must include screenshots of the following scripts and their terminal output, clearly showing your GitHub username.
-    - lab9a.py
-    - lab9b.py
-    - lab9c.py
-    - lab9d.py
+    - Task 1
+    - Task 2
+    - Task 3
+    - Task 4
      
 - Ensure the code and output are clearly readable. Screenshots should be high-resolution (minimum 800x600) and not blurry.
 - Blurry or unreadable submissions will be returned for redo. Resubmissions will only be graded as **Satisfactory** with a grade of 0, provided the work is satisfactory.
