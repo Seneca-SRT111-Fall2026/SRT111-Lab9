@@ -214,8 +214,8 @@ __sub__(self, other)
    - Subtract the real parts
    - Subtract the imaginary parts
    - Return a new ComplexNumber object with the result. (Hint: is similar to __add__(), but use subtraction instead of addition)
-- Create another file called complexnumber_tester.py.
-- In this file, import the ComplexNumber class
+- Create another file called `complexnumber_tester.py`.
+- In this file, import the `ComplexNumber` class
 - Write a main() function that:
    - Creates two complex number objects
    - Subtracts them using the - operator
