@@ -92,7 +92,7 @@ Complete all assigned in-class tasks during your scheduled lab.
 | Task 3 - Overloading Equality, and `is` vs `==` | 1.0 |
 | **Total** | **3** |
 
-- Complete Part A in VS Code, in your `Lab09` folder (see [Setting Up](#setting-up-one-folder-for-the-whole-lab)).
+- Complete Part A in VS Code, in your `Lab09` folder.
 - Demonstrate your completed work to the professor before leaving the lab.
 - The professor may ask you to explain portions of your code.
 - No submission is required for Part A, but keep the files in `Lab09`: they are part of your final repository.
